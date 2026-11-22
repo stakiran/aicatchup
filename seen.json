@@ -347,6 +347,19 @@
     { "id": "hf:2611.12806", "week": "2026-W46", "title": "Heterogeneous Tactile Representation" },
     { "id": "hf:2611.06043", "week": "2026-W46", "title": "Confucius4-R2T2" },
     { "id": "hf:2611.14033", "week": "2026-W46", "title": "Few-Step Streaming Video Generation" },
-    { "id": "hf:2611.03953", "week": "2026-W46", "title": "P^2-MOPD" }
+    { "id": "hf:2611.03953", "week": "2026-W46", "title": "P^2-MOPD" },
+
+    { "id": "anthropic:anthropic-prices-initial-public-offering", "week": "2026-W47", "title": "IPO価格決定" },
+    { "id": "anthropic:ipo-close", "week": "2026-W47", "title": "IPOクロージング" },
+    { "id": "openai:perplexity-and-intelligence", "week": "2026-W47", "title": "Perplexity and Intelligence" },
+    { "id": "openai:introducing-medchembench", "week": "2026-W47", "title": "MedChemBench" },
+    { "id": "openai:managing-frontier-ai-risk", "week": "2026-W47", "title": "フロンティアAIのリスク管理" },
+    { "id": "openai:inside-the-codex-sandbox", "week": "2026-W47", "title": "Codexサンドボックスの内部" },
+    { "id": "openai:advancing-chip-design-with-our-models", "week": "2026-W47", "title": "チップ設計の高度化" },
+    { "id": "hf:2611.22115", "week": "2026-W47", "title": "TeleChat to Xing4" },
+    { "id": "hf:2611.18397", "week": "2026-W47", "title": "Gamer" },
+    { "id": "hf:2611.24738", "week": "2026-W47", "title": "Jeveration" },
+    { "id": "hf:2611.18359", "week": "2026-W47", "title": "Envisioning Agentic Robotics" },
+    { "id": "hf:2611.21218", "week": "2026-W47", "title": "InclusionMed" }
   ]
 }
