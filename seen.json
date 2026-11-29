@@ -360,6 +360,14 @@
     { "id": "hf:2611.18397", "week": "2026-W47", "title": "Gamer" },
     { "id": "hf:2611.24738", "week": "2026-W47", "title": "Jeveration" },
     { "id": "hf:2611.18359", "week": "2026-W47", "title": "Envisioning Agentic Robotics" },
-    { "id": "hf:2611.21218", "week": "2026-W47", "title": "InclusionMed" }
+    { "id": "hf:2611.21218", "week": "2026-W47", "title": "InclusionMed" },
+    { "id": "openai:gpt-6-models-demonstrate-intrinsic-protein-design-capabilities", "week": "2026-W48", "title": "GPT-6のタンパク質設計能力" },
+    { "id": "openai:introducing-shirudo", "week": "2026-W48", "title": "OpenAI×Cisco Shirudo" },
+    { "id": "openai:searching-for-distant-planets-with-astra", "week": "2026-W48", "title": "Astraによる系外惑星探索" },
+    { "id": "hf:2611.29897", "week": "2026-W48", "title": "Motion Mamba 2.0" },
+    { "id": "hf:2611.34051", "week": "2026-W48", "title": "Stable Gated DeltaNet-2" },
+    { "id": "hf:2611.34232", "week": "2026-W48", "title": "OS-Omni" },
+    { "id": "hf:2611.31201", "week": "2026-W48", "title": "Embo-Harness" },
+    { "id": "hf:2611.30634", "week": "2026-W48", "title": "Loom Attention" }
   ]
 }
