@@ -368,6 +368,19 @@
     { "id": "hf:2611.34051", "week": "2026-W48", "title": "Stable Gated DeltaNet-2" },
     { "id": "hf:2611.34232", "week": "2026-W48", "title": "OS-Omni" },
     { "id": "hf:2611.31201", "week": "2026-W48", "title": "Embo-Harness" },
-    { "id": "hf:2611.30634", "week": "2026-W48", "title": "Loom Attention" }
+    { "id": "hf:2611.30634", "week": "2026-W48", "title": "Loom Attention" },
+    { "id": "anthropic:joint-statement-cryptography", "week": "2026-W49", "title": "AnthropicとOpenAIの暗号技術共同声明" },
+    { "id": "anthropic:measuring-capabilities-pacing-frontier", "week": "2026-W49", "title": "フロンティアのペースを測るモデル能力測定" },
+    { "id": "anthropic:joint-statement-post-quantum-cryptography", "week": "2026-W49", "title": "ポスト量子暗号移行の共同声明" },
+    { "id": "openai:joint-statement-recent-advances-cryptography", "week": "2026-W49", "title": "暗号技術の進展に関する共同声明" },
+    { "id": "openai:openai-aws-reinvent-2026", "week": "2026-W49", "title": "OpenAI×AWS re:Invent提携拡大" },
+    { "id": "openai:expanding-our-salesforce-partnership", "week": "2026-W49", "title": "OpenAI×Salesforce提携拡大" },
+    { "id": "openai:how-we-measure-alignment", "week": "2026-W49", "title": "アラインメントの測定方法" },
+    { "id": "openai:people-must-remain-in-control-of-the-future", "week": "2026-W49", "title": "人間が未来の主導権を握り続ける" },
+    { "id": "hf:2611.41659", "week": "2026-W49", "title": "Time to Ground" },
+    { "id": "hf:2612.00725", "week": "2026-W49", "title": "PuzzleMixEscape" },
+    { "id": "hf:2612.04362", "week": "2026-W49", "title": "EmbodiVerse" },
+    { "id": "hf:2612.02442", "week": "2026-W49", "title": "Freehand" },
+    { "id": "hf:2612.03907", "week": "2026-W49", "title": "Recurloop Transformer" }
   ]
 }
