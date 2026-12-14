@@ -381,6 +381,11 @@
     { "id": "hf:2612.00725", "week": "2026-W49", "title": "PuzzleMixEscape" },
     { "id": "hf:2612.04362", "week": "2026-W49", "title": "EmbodiVerse" },
     { "id": "hf:2612.02442", "week": "2026-W49", "title": "Freehand" },
-    { "id": "hf:2612.03907", "week": "2026-W49", "title": "Recurloop Transformer" }
+    { "id": "hf:2612.03907", "week": "2026-W49", "title": "Recurloop Transformer" },
+    { "id": "hf:2612.15490", "week": "2026-W51", "title": "StreamJIT" },
+    { "id": "hf:2612.18324", "week": "2026-W51", "title": "WaveRL" },
+    { "id": "hf:2612.12662", "week": "2026-W51", "title": "Vibrics" },
+    { "id": "hf:2612.12533", "week": "2026-W51", "title": "AnyTool-Agent" },
+    { "id": "hf:2612.03282", "week": "2026-W51", "title": "Intact Semantic Representation（離散視覚生成）" }
   ]
 }
