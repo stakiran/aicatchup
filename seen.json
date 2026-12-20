@@ -386,6 +386,21 @@
     { "id": "hf:2612.18324", "week": "2026-W51", "title": "WaveRL" },
     { "id": "hf:2612.12662", "week": "2026-W51", "title": "Vibrics" },
     { "id": "hf:2612.12533", "week": "2026-W51", "title": "AnyTool-Agent" },
-    { "id": "hf:2612.03282", "week": "2026-W51", "title": "Intact Semantic Representation（離散視覚生成）" }
+    { "id": "hf:2612.03282", "week": "2026-W51", "title": "Intact Semantic Representation（離散視覚生成）" },
+    { "id": "anthropic:expanding-safeguards-ai-research", "week": "2026-W51", "title": "AI研究のセーフガード拡充" },
+    { "id": "anthropic:conjectures", "week": "2026-W51", "title": "Claude Conjectures" },
+    { "id": "anthropic:model-hardware-standard-arm", "week": "2026-W51", "title": "Arm とモデル・ハードウェア標準" },
+    { "id": "anthropic:disrupting-deceptive-recruitment-russia", "week": "2026-W51", "title": "欺瞞的な人材募集でのClaude悪用を阻止" },
+    { "id": "anthropic:policy-principles-embedded-evaluators", "week": "2026-W51", "title": "独立評価者の政策原則" },
+    { "id": "openai:introducing-gpt-live-1-2", "week": "2026-W51", "title": "GPT-Live-1.2" },
+    { "id": "openai:meet-skydive", "week": "2026-W51", "title": "Skydive" },
+    { "id": "openai:preserving-human-understanding", "week": "2026-W51", "title": "人間の理解を保つ" },
+    { "id": "openai:human-oversight-of-ai-research", "week": "2026-W51", "title": "AI研究における人間の監督の測定" },
+    { "id": "openai:enterprise-ai-in-2027", "week": "2026-W51", "title": "企業間のAI格差" },
+    { "id": "hf:2612.22573", "week": "2026-W51", "title": "360°-JEPA" },
+    { "id": "hf:2612.18501", "week": "2026-W51", "title": "OpenPhysics-Bench" },
+    { "id": "hf:2612.16318", "week": "2026-W51", "title": "LingSante-3.1-flash" },
+    { "id": "hf:2612.11568", "week": "2026-W51", "title": "What Matters Right Now?" },
+    { "id": "hf:2612.20313", "week": "2026-W51", "title": "NexTron" }
   ]
 }
