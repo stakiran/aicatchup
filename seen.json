@@ -401,6 +401,20 @@
     { "id": "hf:2612.18501", "week": "2026-W51", "title": "OpenPhysics-Bench" },
     { "id": "hf:2612.16318", "week": "2026-W51", "title": "LingSante-3.1-flash" },
     { "id": "hf:2612.11568", "week": "2026-W51", "title": "What Matters Right Now?" },
-    { "id": "hf:2612.20313", "week": "2026-W51", "title": "NexTron" }
+    { "id": "hf:2612.20313", "week": "2026-W51", "title": "NexTron" },
+    { "id": "anthropic:claude-opus-5-6-and-sonnet-5-6", "week": "2026-W52", "title": "Claude Opus 5.6 / Sonnet 5.6" },
+    { "id": "anthropic:aligning-claude", "week": "2026-W52", "title": "Claudeのアライメントへのアプローチ" },
+    { "id": "anthropic:updating-claudes-constitution", "week": "2026-W52", "title": "Claudeの憲法を更新" },
+    { "id": "anthropic:piloting-a-speed-limit", "week": "2026-W52", "title": "AI自己改善の速度制限" },
+    { "id": "openai:voyager", "week": "2026-W52", "title": "OpenAI Voyager" },
+    { "id": "openai:gpt-ada-physics", "week": "2026-W52", "title": "GPT-Ada 物理学" },
+    { "id": "openai:introducing-gpt-6-2-cyber", "week": "2026-W52", "title": "GPT-6.2 Cyber" },
+    { "id": "openai:chatgpt-financial-services-updates", "week": "2026-W52", "title": "ChatGPT for Financial Services" },
+    { "id": "openai:openai-safety-cases-update", "week": "2026-W52", "title": "セーフティケース更新" },
+    { "id": "hf:2612.39766", "week": "2026-W52", "title": "WebsiteBench" },
+    { "id": "hf:2612.41291", "week": "2026-W52", "title": "3DGameAgentBench" },
+    { "id": "hf:2612.37536", "week": "2026-W52", "title": "Learning What to Remember" },
+    { "id": "hf:2612.34628", "week": "2026-W52", "title": "Self-Managing Agent Teams" },
+    { "id": "hf:2612.41450", "week": "2026-W52", "title": "RSIBench" }
   ]
 }
